@@ -1,0 +1,24 @@
+,0
+Model,Proposed EHBRD-v2
+Accuracy,0.9793
+Balanced Accuracy,0.8217
+Precision,0.9417
+Recall,0.6456
+Specificity,0.9978
+F1,0.7660
+MCC,0.7703
+False Positive Rate,0.0022
+TP,3002
+TN,83814
+FP,186
+FN,1648
+ROC-AUC,0.9654
+PR-AUC,0.8536
+Event Precision,0.8293
+Event Recall,0.6800
+Event F1,0.7473
+Detection Rate,0.6800
+Detection Delay (hours),2.3706
+Event TP,170
+Event FP,35
+Event FN,80

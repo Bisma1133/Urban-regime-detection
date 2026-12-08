@@ -1,0 +1,10 @@
+,Metric,Headline Estimate,Bootstrap Mean,CI95 Lower,CI95 Upper
+0,Balanced Accuracy,0.8217,0.8217,0.7903,0.849
+1,Precision,0.9417,0.9414,0.9317,0.9497
+2,Recall,0.6456,0.6455,0.5826,0.7002
+3,F1,0.766,0.7655,0.7192,0.8049
+4,False Positive Rate,0.0022,0.0022,0.002,0.0024
+5,Event Precision,0.8293,0.8301,0.77,0.8883
+6,Detection Rate,0.68,0.6803,0.62,0.736
+7,Event F1,0.7473,0.7474,0.6966,0.7931
+8,Detection Delay (hours),2.3706,2.3691,2.2412,2.513

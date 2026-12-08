@@ -1,0 +1,5 @@
+,Ablation,Event F1,False Positive Rate,Event F1 Drop
+1,Without CED/entropy,0.2297,0.0988,0.5176
+3,Without CFD/operational,0.5327,0.0014,0.2146
+4,Without k-of-n persistence (1-of-1),0.6512,0.0076,0.0961
+2,Without JSD,0.6771,0.0056,0.0701

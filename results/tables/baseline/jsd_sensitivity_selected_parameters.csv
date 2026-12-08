@@ -1,0 +1,5 @@
+,Model,Parameters,Event F1,FPR,Detection Delay,Balanced Accuracy,F1,Detection Rate
+0,Threshold-Based,threshold=6.56612629,0.1712,0.0072,0.2979,0.5235,0.0664,0.376
+1,Moving Average,window=48;z=4.0,0.2141,0.0061,0.2075,0.525,0.07,0.424
+2,CUSUM,drift=0.75;threshold=5,0.0991,0.021,0.9643,0.5228,0.0647,0.448
+3,Entropy-Only,collapse_threshold=0.07118050,0.22,0.001,0.0,0.5175,0.054,0.248

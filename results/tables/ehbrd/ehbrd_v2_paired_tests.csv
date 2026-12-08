@@ -1,0 +1,21 @@
+,Baseline,Metric,N,Proposed Mean,Baseline Mean,Mean Difference,Paired t p-value,Wilcoxon p-value,Paired Cohen d
+0,CUSUM,Event F1,250,0.6647,0.0907,0.5739,0.0,0.0,1.2191
+1,CUSUM,F1,250,0.5521,0.0278,0.5243,0.0,0.0,1.3937
+2,CUSUM,Balanced Accuracy,250,0.7531,0.5078,0.2453,0.0,0.0,1.343
+3,CUSUM,False Positive Rate,250,0.0022,0.0035,-0.0013,0.0,0.0,-0.3701
+4,Entropy-Only,Event F1,250,0.6647,0.2393,0.4253,0.0,0.0,0.8471
+5,Entropy-Only,F1,250,0.5521,0.0516,0.5005,0.0,0.0,1.2943
+6,Entropy-Only,Balanced Accuracy,250,0.7531,0.5161,0.237,0.0,0.0,1.2782
+7,Entropy-Only,False Positive Rate,250,0.0022,0.0007,0.0015,0.0,0.0,0.6722
+8,Isolation Forest,Event F1,250,0.6647,0.0215,0.6431,0.0,0.0,1.3781
+9,Isolation Forest,F1,250,0.5521,0.1164,0.4358,0.0,0.0,1.2983
+10,Isolation Forest,Balanced Accuracy,250,0.7531,0.5928,0.1603,0.0,0.0,0.849
+11,Isolation Forest,False Positive Rate,250,0.0022,0.751,-0.7488,0.0,0.0,-3.6236
+12,Moving Average,Event F1,250,0.6647,0.1444,0.5203,0.0,0.0,1.1589
+13,Moving Average,F1,250,0.5521,0.0496,0.5025,0.0,0.0,1.3457
+14,Moving Average,Balanced Accuracy,250,0.7531,0.5163,0.2368,0.0,0.0,1.2812
+15,Moving Average,False Positive Rate,250,0.0022,0.007,-0.0048,0.0,0.0,-1.0004
+16,Threshold-Based,Event F1,250,0.6647,0.1051,0.5595,0.0,0.0,1.2324
+17,Threshold-Based,F1,250,0.5521,0.0295,0.5227,0.0,0.0,1.3888
+18,Threshold-Based,Balanced Accuracy,250,0.7531,0.5096,0.2435,0.0,0.0,1.3315
+19,Threshold-Based,False Positive Rate,250,0.0022,0.0014,0.0008,0.0,0.0,0.3002

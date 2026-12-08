@@ -1,0 +1,2 @@
+,Candidate,Model Params,ON Threshold,OFF Threshold,OFF Ratio,k Hits,n Window,OFF Patience,Accuracy,Balanced Accuracy,Precision,Recall,Specificity,F1,MCC,False Positive Rate,TP,TN,FP,FN,ROC-AUC,PR-AUC,Event Precision,Event Recall,Event F1,Detection Rate,Detection Delay (hours),Event TP,Event FP,Event FN,Applied FPR Cap
+1903,6,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.0...",0.95,0.475,0.5,3,6,2,0.986,0.9056,0.9258,0.815,0.9961,0.8669,0.8615,0.0039,599,12384,48,136,0.9854,0.9308,0.8421,0.8649,0.8533,0.8649,2.3438,32,6,5,0.05

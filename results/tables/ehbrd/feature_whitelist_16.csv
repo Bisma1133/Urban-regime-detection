@@ -1,0 +1,17 @@
+,Feature
+0,trips__z
+1,mean_speed_mph__z
+2,mean_dur_min__z
+3,pickup_entropy_norm__z
+4,destination_entropy_norm__z
+5,od_entropy_norm__z
+6,pickup_jsd__z
+7,destination_jsd__z
+8,od_jsd__z
+9,CED
+10,JSD_SIGNAL
+11,CFD
+12,CED_x_JSD
+13,CED_x_CFD
+14,JSD_x_CFD
+15,TOTAL_BEHAVIOR_MAG

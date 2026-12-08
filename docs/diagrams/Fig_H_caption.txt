@@ -1,0 +1,11 @@
+Suggested caption (put this under the figure in the paper, not inside the image):
+
+Fig. 1 Overview of the proposed EHBRD-v2 framework. (a) Hourly NYC TLC data (2023-2025)
+are aggregated into nine behavioural signals and split chronologically into reference (2023),
+tuning (2024) and test (2025) years. (b) Each signal is standardised against its 2023
+hour-of-week median and robust scale, grouped into three evidence families (CED, JSD, CFD),
+and combined into a 16-dimensional feature vector. (c) A gradient-boosted classifier estimates
+the hourly transition probability, and a causal 3-of-6 evidence rule converts it into regime
+alerts; the model and rule are tuned on 2024 only and then frozen. (d) The frozen detector is
+evaluated on 250 controlled 2025 transitions against five baselines, while a separate branch
+segments the unlabelled 2025 year with PELT and ranks regimes by RTS for review.

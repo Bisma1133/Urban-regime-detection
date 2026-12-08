@@ -1,0 +1,7 @@
+,Check,Passed
+0,2023 context only,True
+1,2024 model/rule tuning only,True
+2,New final seed excludes original and seed-9091...,True
+3,Explicit feature whitelist,True
+4,No natural accuracy/F1 claim,True
+5,Pooled CI matches pooled estimator definition,True

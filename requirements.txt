@@ -1,0 +1,16 @@
+# Python 3.12 (notebook kernel reported 3.12.13 on Kaggle)
+# Only xgboost was printed by the notebook (3.4.1). The other versions were installed
+# unpinned on Kaggle; run tools/print_versions.py in the same environment and pin them here.
+xgboost==3.4.1
+ruptures
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+joblib
+pyarrow
+lxml            # only for tools/extract_outputs.py
+torch           # optional: GPU detection and GPU bootstrap (CPU also works)
+duckdb          # only for src/data_build/nb1_build_dataset.py

@@ -1,0 +1,5 @@
+,Model,Total Alert Hours,Alert Rate,Number of Alert Episodes,Mean Episode Duration,Median Episode Duration,Max Episode Duration,ECR
+0,Threshold-Based,9,0.001,9,1.0,1.0,1,
+1,Moving Average,79,0.009,75,1.0533,1.0,2,
+2,CUSUM,29,0.0033,29,1.0,1.0,1,
+3,Entropy-Only,5,0.0006,5,1.0,1.0,1,0.0006

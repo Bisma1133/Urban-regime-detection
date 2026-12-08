@@ -1,0 +1,11 @@
+,Item,Value
+0,Total hourly observations,26304
+1,Reference observations,8760
+2,Development observations,8784
+3,Test observations,8760
+4,Start timestamp,2023-01-01 00:00:00
+5,End timestamp,2025-12-31 23:00:00
+6,Expected hourly timestamps,26304
+7,Missing timestamps,0
+8,Duplicate timestamps,0
+9,Numeric columns,38

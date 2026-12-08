@@ -1,0 +1,17 @@
+,Feature,Importance
+0,TOTAL_BEHAVIOR_MAG,0.2345
+1,CFD,0.1674
+2,od_entropy_norm__z,0.1166
+3,JSD_SIGNAL,0.0732
+4,trips__z,0.0674
+5,mean_speed_mph__z,0.0503
+6,CED_x_CFD,0.0479
+7,od_jsd__z,0.0438
+8,destination_entropy_norm__z,0.0396
+9,pickup_entropy_norm__z,0.0333
+10,destination_jsd__z,0.0277
+11,JSD_x_CFD,0.0244
+12,CED,0.0211
+13,mean_dur_min__z,0.0187
+14,pickup_jsd__z,0.0173
+15,CED_x_JSD,0.0169

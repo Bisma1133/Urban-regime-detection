@@ -1,0 +1,4 @@
+,split,min,max,count
+0,development,2024,2024,8784
+1,reference,2023,2023,8760
+2,test,2025,2025,8760

@@ -1,0 +1,6 @@
+,Type,Total Events,Detected,Missed,False Event Starts,Detection Rate
+3,mixed,50,48,2,1,0.96
+2,entropy_collapse,50,46,4,6,0.92
+4,redistribution,50,37,13,11,0.74
+1,demand,50,23,27,11,0.46
+0,congestion,50,16,34,6,0.32
